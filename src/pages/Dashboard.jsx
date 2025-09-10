@@ -1,8 +1,8 @@
 import { useSelector } from "react-redux";
-import Card from "../components/card";
+import Card from "../components/Card";
 import { LineChartCard, BarChartCard, PieChartCard } from "../components/Charts";
 import CheckTable from "../components/CheckTable";
-import ComplexTable from "../components/complexTable";
+import ComplexTable from "../components/ComplexTable";
 import TaskList from "../components/TaskList";
 import TeamCard from "../components/TeamCard";
 import CalendarWidget from "../components/CalendarWidget";
